@@ -8,7 +8,7 @@
 	},
 	"lint-staged": {
 		"**/*.{ts,js}": [
-			"ng lint --fix"
+			"eslint --fix"
 		],
 		"**/*.{ts,js,json,md,scss,html,css}": [
 			"prettier --write"
